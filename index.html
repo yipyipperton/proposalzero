@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#4F46E5" />
+    <meta name="description" content="Create professional business proposals online for free. Customize beautiful templates, add pricing and project timelines, and export PDF proposals without registration or subscriptions." />
+    <meta name="application-name" content="ProposalZero" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="ProposalZero" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="ProposalZero — Free Business Proposal Builder & PDF Generator" />
+    <meta property="og:description" content="Create professional business proposals online for free. Customize beautiful templates, add pricing and project timelines, and export PDF proposals without registration or subscriptions." />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="ProposalZero — Free Business Proposal Builder & PDF Generator" />
+    <meta name="twitter:description" content="Create professional business proposals online for free. Customize templates, add pricing and timelines, and export PDFs without registration." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <title>ProposalZero — Free Business Proposal Builder & PDF Generator</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "ProposalZero",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Any",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "description": "Free, privacy-first business proposal builder that runs in the browser and stores documents locally."
+      }
+    </script>
+    <script>
+      try {
+        var redirect = sessionStorage.getItem('pz-redirect')
+        if (redirect) {
+          sessionStorage.removeItem('pz-redirect')
+          history.replaceState(null, '', redirect)
+        }
+        var raw = localStorage.getItem('proposalzero.settings')
+        var theme = raw ? JSON.parse(raw).theme : 'system'
+        var dark = theme === 'dark' || (theme !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches)
+        if (dark) document.documentElement.classList.add('dark')
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
