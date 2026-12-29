@@ -1,5 +1,7 @@
 # ProposalZero
 
+[![CI](https://github.com/yipyipperton/proposalzero/actions/workflows/ci.yml/badge.svg)](https://github.com/yipyipperton/proposalzero/actions/workflows/ci.yml)
+
 Professional proposals. Zero friction.
 
 ProposalZero is a free, privacy-first business proposal builder that runs entirely in the browser. Create proposals, customize templates, and export PDFs without an account, subscription, or server.
